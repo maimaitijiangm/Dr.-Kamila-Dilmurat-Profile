@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141517">
+<meta name="format-detection" content="telephone=no">
+<title>Maize yield forecasting with drone data fusion | Kamila Dilmurat</title>
+<meta name="description" content="Forecasting grain yield before harvest helps breeders screen plots faster and tells policymakers where production may fall. This paper asked how much drone LiDAR adds to hyperspectral imagery for maize yield prediction.">
+<meta property="og:title" content="Maize yield forecasting with drone data fusion | Kamila Dilmurat">
+<meta property="og:description" content="Forecasting grain yield before harvest helps breeders screen plots faster and tells policymakers where production may fall. This paper asked how much drone LiDAR adds to hyperspectral imagery for maize yield prediction.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23141517'/%3E%3Ctext x='32' y='41' font-size='24' font-weight='700' text-anchor='middle' fill='white' font-family='Arial'%3EKD%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../index.html" aria-label="Home"><span class="emblem">KD</span><span><b>Kamila Dilmurat, Ph.D.</b><small>Remote Sensing &amp; GeoAI</small></span></a>
+  <nav class="main" id="main-nav" aria-label="Main"><a href="../index.html">Home</a><a href="../experience.html"><span class="l">Professional Experience</span><span class="s">Experience</span></a><a href="../research.html">Research</a><a href="../publications.html" aria-current="page">Publications</a><a href="../teaching.html"><span class="l">Teaching &amp; Outreach</span><span class="s">Teaching</span></a></nav>
+</div></header>
+<main id="content">
+
+<div class="banner"><div class="wrap">
+  <div class="eyebrow">Paper highlight · ISPRS Annals, V-3-2022, 193–199 · XXIV ISPRS Congress, Nice</div>
+  <h1 style="font-size:clamp(1.7rem,3.4vw,2.4rem)">AI-Driven Maize Yield Forecasting Using UAV-Based Hyperspectral and LiDAR Data Fusion</h1>
+  <p>Forecasting grain yield before harvest helps breeders screen plots faster and tells policymakers where production may fall. This paper asked how much drone LiDAR adds to hyperspectral imagery for maize yield prediction.</p>
+  <div class="facts"><div class="fact"><small>Crop</small><b>Maize (corn)</b></div><div class="fact"><small>Site</small><b>Champaign, Illinois</b></div><div class="fact"><small>Plots</small><b>369</b></div><div class="fact"><small>Flight</small><b>26 Aug 2020</b></div></div>
+</div></div>
+<section class="tight"><div class="wrap">
+  <h2>Approach</h2>
+  <figure class="figure photo" style="max-width:720px;margin-left:auto;margin-right:auto"><img src="../assets/img/maize-workflow.jpg" alt="Workflow: hyperspectral preprocessing and feature extraction, LiDAR point cloud processing, and AutoML model building for grain yield" loading="lazy"><figcaption>Workflow: hyperspectral orthorectification, radiometric calibration and mosaicking (269 reflectance bands, 33 vegetation indices, 160 GLCM texture features); LiDAR filtering, ground classification and DEM normalization (60 canopy structure features); and AutoML models built from hyperspectral, LiDAR and fused features. From Dilmurat et al. (2022), <em>ISPRS Annals</em>, V-3-2022, 193–199 (open access, CC BY 4.0).</figcaption></figure>
+  <ul class="check"><li>Collected hyperspectral (269 VNIR bands, ~3 cm) and LiDAR (~900 points/m²) data from 50 m over a University of Illinois research field.</li><li>Derived canopy spectral and texture features from the hyperspectral imagery and canopy height and intensity metrics from the LiDAR point cloud.</li><li>Compared hyperspectral, LiDAR, and fused feature sets across five H2O AutoML models against harvested plot yield.</li></ul>
+</div></section>
+<section class="tight alt"><div class="wrap">
+  <h2>Key results</h2>
+  <figure class="figure"><div class="d-only"><svg viewBox="0 0 640 250" role="img" aria-label="Range of R squared for maize yield by data source" style="font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif"><line x1="120.0" x2="120.0" y1="24" y2="200" stroke="#e6e3da"/><text x="120.0" y="218" font-size="12" text-anchor="middle" fill="#66756e">0.50</text><line x1="190.0" x2="190.0" y1="24" y2="200" stroke="#e6e3da"/><text x="190.0" y="218" font-size="12" text-anchor="middle" fill="#66756e">0.55</text><line x1="260.0" x2="260.0" y1="24" y2="200" stroke="#e6e3da"/><text x="260.0" y="218" font-size="12" text-anchor="middle" fill="#66756e">0.60</text><line x1="330.0" x2="330.0" y1="24" y2="200" stroke="#e6e3da"/><text x="330.0" y="218" font-size="12" text-anchor="middle" fill="#66756e">0.65</text><line x1="400.0" x2="400.0" y1="24" y2="200" stroke="#e6e3da"/><text x="400.0" y="218" font-size="12" text-anchor="middle" fill="#66756e">0.70</text><line x1="470.0" x2="470.0" y1="24" y2="200" stroke="#e6e3da"/><text x="470.0" y="218" font-size="12" text-anchor="middle" fill="#66756e">0.75</text><line x1="540.0" x2="540.0" y1="24" y2="200" stroke="#e6e3da"/><text x="540.0" y="218" font-size="12" text-anchor="middle" fill="#66756e">0.80</text><line x1="610.0" x2="610.0" y1="24" y2="200" stroke="#e6e3da"/><text x="610.0" y="218" font-size="12" text-anchor="middle" fill="#66756e">0.85</text><text x="365.0" y="242" font-size="12" text-anchor="middle" fill="#66756e">Test R² (range across GBM, NN, DRF, XRT, GLM)</text><text x="108" y="63.3" font-size="14" text-anchor="end" fill="#16211d">Hyperspectral</text><rect x="442.0" y="47.3" width="42.0" height="22" rx="11" fill="#2f7d5b" opacity=".9"/><text x="436.0" y="62.3" font-size="12" text-anchor="end" fill="#3c4a44">0.73</text><text x="490.0" y="62.3" font-size="12" fill="#3c4a44">0.76</text><text x="108" y="120.0" font-size="14" text-anchor="end" fill="#16211d">LiDAR</text><rect x="190.0" y="104.0" width="168.0" height="22" rx="11" fill="#3a6ea5" opacity=".9"/><text x="184.0" y="119.0" font-size="12" text-anchor="end" fill="#3c4a44">0.55</text><text x="364.0" y="119.0" font-size="12" fill="#3c4a44">0.67</text><text x="108" y="176.7" font-size="14" text-anchor="end" fill="#16211d">Fusion</text><rect x="470.0" y="160.7" width="56.0" height="22" rx="11" fill="#b4532e" opacity=".9"/><text x="464.0" y="175.7" font-size="12" text-anchor="end" fill="#3c4a44">0.75</text><text x="532.0" y="175.7" font-size="12" fill="#3c4a44">0.79</text></svg></div><div class="m-only mchart"><div class="mgroup"><b>Hyperspectral <em>R² 0.73–0.76</em></b><div class="mtrack rng"><span style="left:65.7%;width:8.6%;background:#2f7d5b"></span></div></div><div class="mgroup"><b>LiDAR <em>R² 0.55–0.67</em></b><div class="mtrack rng"><span style="left:14.3%;width:34.3%;background:#3a6ea5"></span></div></div><div class="mgroup"><b>Fusion <em>R² 0.75–0.79</em></b><div class="mtrack rng"><span style="left:71.4%;width:11.4%;background:#b4532e"></span></div></div><div class="maxis"><span>0.50</span><span>0.85</span></div><div class="maxis" style="justify-content:center">Test R² range across five AutoML models</div></div><figcaption>Test R² for maize yield across the five AutoML models, by data source. Fusion gave the highest and most stable accuracy; LiDAR alone was lower and more model-dependent. Values from Dilmurat et al. (2022).</figcaption></figure>
+  <div class="cols">
+    <div><h3>Findings</h3><ul class="check"><li>Hyperspectral features predicted yield with R² = 0.73–0.76.</li><li>LiDAR structure features alone gave R² = 0.55–0.67.</li><li>Fusion performed best (R² = 0.75–0.79), with GBM the top model for fusion and LiDAR inputs.</li></ul></div>
+    <div><h3>Why it matters</h3><ul class="check"><li>Demonstrates that canopy structure complements spectral information and helps offset optical saturation in dense canopies.</li><li>Provides a reproducible AutoML pipeline for plot-level yield forecasting in breeding trials.</li><li>Laid the groundwork for the companion seed-composition study (Remote Sensing, 2022).</li></ul></div>
+  </div>
+</div></section>
+<section class="tight"><div class="wrap">
+  <h2>Citation</h2>
+  <div class="cite"><span class="me">Dilmurat, K.</span>, Sagan, V., &amp; Moose, S. (2022). AI-driven maize yield forecasting using UAV-based hyperspectral and LiDAR data fusion. <em>ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences</em>, V-3-2022, 193–199.</div>
+  <div class="btns"><a class="btn primary" href="https://doi.org/10.5194/isprs-annals-V-3-2022-193-2022" target="_blank" rel="noopener">Open-access paper (DOI) &nearr;</a><a class="btn" href="../publications.html">All publications</a></div>
+  <div class="pager"><a href="seed-composition-uav.html">&larr; Seed composition from drone hyperspectral + LiDAR</a><a href="sorghum-irrigation-planetscope.html">Detecting irrigation treatments in sorghum from space &rarr;</a></div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+  <nav class="foot" aria-label="Footer"><a href="../index.html">Home</a><a href="../experience.html">Professional Experience</a><a href="../research.html">Research</a><a href="../publications.html" aria-current="page">Publications</a><a href="../teaching.html">Teaching &amp; Outreach</a></nav>
+  <div>&copy; <span id="year">2026</span> Kamila Dilmurat · <a href="mailto:kamila.dilimulati@slu.edu">kamila.dilimulati@slu.edu</a></div>
+  <div class="fl"><a href="https://scholar.google.com/citations?user=eqFqTsYAAAAJ" target="_blank" rel="noopener">Google Scholar</a><a href="https://www.linkedin.com/in/kamila-dilmurat" target="_blank" rel="noopener">LinkedIn</a></div>
+</div></footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
